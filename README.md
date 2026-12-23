@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Animated Typing Text -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=000000&center=true&vcenter=true&width=700&lines=Tech,+Management+%26+Business;Product+Manager+%26+Data+Science;Deciphering+the+Poneglyphs+of+Data;VibeCoding+with+Python+%26+R;PhD+in+Management+%7C+BSc+in+CS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2563EB&center=true&vcenter=true&width=700&lines=Tech,+Management+%26+Business;Product+Manager+%26+Data+Science;Deciphering+the+Poneglyphs+of+Data;VibeCoding+with+Python+%26+R;PhD+in+Management+%7C+BSc+in+CS" alt="Typing SVG" />
 
   <br/><br/>
 
@@ -33,16 +33,6 @@ When I'm not managing projects, analyzing datasets, or writing academic papers, 
 - 🏴‍☠️ Watching **One Piece** — sailing alongside my trusted crew across the vast **Data Sea** (definitely not just a data lake!) in search of the **All Blue of Data**. My favorite character is **Nico Robin** because deciphering complex datasets feels a lot like reading Poneglyphs!
 - 🔥 Hanging out with my favorite Pokémon: **Charmander** (to spark new project ideas) and **Psyduck** (when the code throws unexpected errors).
 - 🍵 Playing **cozy games**, exploring **RPGs**, reading good **books**, listening to **music**, enjoying good **coffee and tea** and taking highly strategic **naps**.
-
----
-
-### 🎧 On My Headphones (YouTube Music)
-
-<div align="center">
-  <a href="https://www.last.fm/user/deaballe">
-    <img src="https://lastfm-recently-played.vercel.app/api?user=deaballe&count=2&width=400" alt="Recent Tracks" />
-  </a>
-</div>
 
 ---
 

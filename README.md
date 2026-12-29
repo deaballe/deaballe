@@ -5,6 +5,10 @@
 
   <br/><br/>
 
+  [![ScholarlyIndex 2026](https://scholarlyindex.com/badge/SI-1ae2db53e1e2364e.svg)](https://scholarlyindex.com/scholar/SI-1ae2db53e1e2364e)
+
+<br/><br/> 
+
   <!-- Fun Custom Badges -->
   <img src="https://img.shields.io/badge/Favorite_Nakama-Nico_Robin-9b59b6?style=for-the-badge&logo=bookstack" />
   <img src="https://img.shields.io/badge/Status-Navigating_the_Data_Sea-blue?style=for-the-badge&logo=anchor" />

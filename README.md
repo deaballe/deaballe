@@ -1,10 +1,5 @@
 <div align="center">
 
-  <!-- Animated Typing Text -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2563EB&center=true&vcenter=true&width=700&lines=Tech,+Management+%26+Business;Product+Manager+%26+Data+Science;Deciphering+the+Poneglyphs+of+Data;VibeCoding+with+Python+%26+R;PhD+in+Management+%7C+BSc+in+CS" alt="Typing SVG" />
-
-  <br/><br/>
-
   [![ScholarlyIndex 2026](https://scholarlyindex.com/badge/SI-1ae2db53e1e2364e.svg)](https://scholarlyindex.com/scholar/SI-1ae2db53e1e2364e)
 
 <br/>
